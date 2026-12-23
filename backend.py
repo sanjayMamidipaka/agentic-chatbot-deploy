@@ -20,7 +20,10 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import FAISS
 
 load_dotenv()
-llm = ChatOpenAI(model='gpt-6-astra')
+llm = ChatOpenAI(
+    model='gpt-6-astra',
+    use_responses_api=True,
+)
 embeddings = OpenAIEmbeddings(model='text-embedding-3-small')
 
 
